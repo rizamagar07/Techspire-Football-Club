@@ -2,7 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
   loadPlayers();
   loadFixtures();
 
-  // Handle Player Registration
   const playerForm = document.getElementById('playerForm');
   if (playerForm) {
     playerForm.addEventListener('submit', e => {
@@ -12,7 +11,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Handle Team Registration
   const teamForm = document.getElementById('teamForm');
   if (teamForm) {
     teamForm.addEventListener('submit', e => {
@@ -28,10 +26,10 @@ function loadPlayers() {
   if (!playerList) return;
 
   const players = [
-    { name: "Shreeyansh Poudel", position: "Midfielder", age: 20, image: "images/473396478_2943955595767199_8708406628807614391_n.jpg" },
+    { name: "Shreeyansh Poudel", position: "Midfielder", age: 20, image: "images/Tobiyaaaa.png" },
     { name: "Sabin Ruchal", position: "Forward", age: 21, image: "images/WhatsApp Image 2025-06-16 at 12.36.22 PM.jpeg" },
     { name: "Diya Adhikari", position: "Goalkeeper", age: 18, image: "images/386380356_383740268056178_5612560458492953179_n.jpg" },
-    { name: "Anupa Thapa", position: "Defender", age: 18, image: "images/457813600_3935561210000896_2944712016746266828_n.jpg" }
+    { name: "Anupa Thapa", position: "Defender", age: 18, image: "images/2b8988fa-1a85-48c1-af4c-c607c4578516.jpg" }
   ];
 
   players.forEach(player => {
@@ -51,9 +49,9 @@ function loadFixtures() {
   if (!fixtureList) return;
 
   const fixtures = [
-    { opponent: "College FC", date: "2025-07-01" },
-    { opponent: "City United", date: "2025-07-15" },
-    { opponent: "Academy Stars", date: "2025-08-01" }
+    { opponent: "Liverpool College", date: "2025-10-01" },
+    { opponent: "Uniglobe College", date: "2025-10-15" },
+    { opponent: "Global College", date: "2025-11-01" }
   ];
 
   fixtures.forEach(fixture => {
@@ -64,3 +62,59 @@ function loadFixtures() {
     fixtureList.appendChild(div);
   });
 }
+
+const staffLoginForm = document.getElementById("staffLoginForm");
+if (staffLoginForm) {
+  staffLoginForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("staffName").value.trim().toLowerCase();
+    const id = document.getElementById("staffID").value.trim();
+    const message = document.getElementById("staffLoginMessage");
+
+    const validStaff = [
+      { name: "rame", id: "S2001" },
+      { name: "shyame", id: "S2002" }
+    ];
+
+    const found = validStaff.find(staff => staff.name === name && staff.id === id);
+
+    if (found) {
+      message.style.color = "green";
+      message.textContent = "Login successful!";
+      setTimeout(() => {
+        window.location.href = "fixtures.html";
+      }, 1000);
+    } else {
+      message.textContent = "Invalid staff name or ID.";
+    }
+  });
+}
+
+const adminLoginForm = document.getElementById("adminLoginForm");
+if (adminLoginForm) {
+  adminLoginForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const username = document.getElementById("adminUsername").value.trim();
+    const password = document.getElementById("adminPassword").value.trim();
+    const message = document.getElementById("adminLoginMessage");
+
+    const validAdmins = [
+      { username: "Shreeyansh", password: "shreeyansh123" },
+      { username: "manager", password: "manager456" }
+    ];
+
+    const found = validAdmins.find(admin => admin.username === username && admin.password === password);
+
+    if (found) {
+      message.style.color = "green";
+      message.textContent = "Login successful!";
+    } else {
+      message.textContent = "Invalid username or password.";
+    }
+  });
+}
+
+    
+

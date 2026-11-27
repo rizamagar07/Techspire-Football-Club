@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Staff Login - Techspire Football Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/techspire-college-logo.png" alt="Club Logo">
+    <h1>Techspire Football Club</h1>
+  </div>
+</header>
+
+<nav class="navbar">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="players.html">Players</a></li>
+    <li><a href="fixtures.html">Fixtures</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="registration.html">Registration</a></li>
+    <li><a href="contact.html">Contact</a></li>
+<li><a href="staff-login.html">Staff Login</a></li>
+<li><a href="admin-login.html">Admin Login</a></li>
+
+  </ul>
+</nav>
+
+<main class="container">
+  <h2>Staff Login</h2>
+
+  <form id="staffLoginForm" class="login-form">
+    <label for="staffName">Staff Name:</label>
+    <input type="text" id="staffName" required>
+
+    <label for="staffID">Staff ID:</label>
+    <input type="text" id="staffID" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <p id="staffLoginMessage" style="color: red; margin-top: 10px;"></p>
+</main>
+
+<footer>
+  <p>© 2025 Techspire Football Club. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
