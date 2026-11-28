@@ -25,12 +25,13 @@ function loadPlayers() {
   const playerList = document.getElementById('player-list');
   if (!playerList) return;
 
-  const players = [
-    { name: "Shreeyansh Poudel", position: "Midfielder", age: 20, image: "images/Tobiyaaaa.png" },
-    { name: "Sabin Ruchal", position: "Forward", age: 21, image: "images/WhatsApp Image 2025-06-16 at 12.36.22 PM.jpeg" },
-    { name: "Diya Adhikari", position: "Goalkeeper", age: 18, image: "images/386380356_383740268056178_5612560458492953179_n.jpg" },
-    { name: "Anupa Thapa", position: "Defender", age: 18, image: "images/2b8988fa-1a85-48c1-af4c-c607c4578516.jpg" }
-  ];
+const players = [
+  { name: "Shreeyansh Poudel", position: "Midfielder", age: 20, image: "images/Tobiyaaaa.png" },
+  { name: "Sabin Ruchal", position: "Forward", age: 21, image: "images/WhatsApp Image 2025-06-16 at 12.36.22 PM.jpeg" },
+  { name: "Diya Adhikari", position: "Goalkeeper", age: 18, image: "images/386380356_383740268056178_5612560458492953179_n.jpg" },
+  { name: "Anupa Thapa", position: "Defender", age: 18, image: "images/2b8988fa-1a85-48c1-af4c-c607c4578516.jpg" },
+  { name: "Rija Kawar Magar", position: "Striker", age: 19, image: "images/rija.jpeg" }
+];
 
   players.forEach(player => {
     const div = document.createElement('div');
