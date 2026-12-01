@@ -260,4 +260,63 @@ footer {
     padding: 12px;
     overflow-x: auto;
   }
+}/* Phones */
+@media (max-width: 600px) {
+  /* compact menu: links wrap into rows */
+  .navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    margin: 0;
+    padding: 8px;
+  }
+
+  .navbar ul li {
+    margin: 0;
+  }
+
+  .navbar ul li a {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .logo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo img {
+    width: 120px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  /* stack the news cards */
+  .news-card {
+    flex-direction: column;
+  }
+
+  .news-card img {
+    width: 100%;
+    height: auto;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  /* media should never overflow the screen */
+  video,
+  img {
+    max-width: 100%;
+  }
+
+  .fixture-list {
+    padding: 12px;
+    overflow-x: auto;
+  }
+}
+.fixture {
+  margin-bottom: 14px;
 }
